@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: process.env.GITHUB_ACTIONS ? '/Gerador-de-escala-5X2-exemplo-/' : '/',
     plugins: [
       react(),
       tailwindcss(),

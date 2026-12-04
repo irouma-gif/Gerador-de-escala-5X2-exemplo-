@@ -242,7 +242,7 @@ export default function App() {
   const handleDownloadPresentation = async () => {
     setExportMenuOpen(false);
     try {
-      const response = await fetch('/apresentacao-escala-5x2-ia.pptx');
+      const response = await fetch(`${import.meta.env.BASE_URL}apresentacao-escala-5x2-ia.pptx`);
       if (!response.ok) {
         throw new Error('Falha ao localizar o arquivo PowerPoint.');
       }
