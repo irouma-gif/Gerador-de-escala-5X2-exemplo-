@@ -1,0 +1,6 @@
+{
+  "name": "Escala 5x2 — Gestão e Auditoria de Jornada",
+  "description": "Ferramenta operacional para geração, edição e auditoria trabalhista de escalas mensais 5x2 para 60 funcionários em 3 turnos, em conformidade com a EC nº 141/2026 e a CLT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
